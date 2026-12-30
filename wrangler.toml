@@ -1,0 +1,8 @@
+name = "supplyhub-api"
+main = "backend/worker.js"
+compatibility_date = "2026-12-30"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "supplyhub-db"
+database_id = "27a26476-1fdb-42a3-bfec-71ff506f2c85"
