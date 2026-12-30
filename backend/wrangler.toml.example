@@ -1,0 +1,11 @@
+name = "supplyhub-by-api"
+main = "worker.js"
+compatibility_date = "2026-12-30"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "supplyhub-by-db"
+database_id = "REPLACE_WITH_DATABASE_ID"
+
+[vars]
+ALLOWED_ORIGIN = "https://REPLACE_WITH_PAGES_DOMAIN"
